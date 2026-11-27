@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Panel | Usthaco Creative</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --brand-yellow: #FFD200;
+            --dark-bg: #0D0D0D;
+            --card-bg: #171717;
+            --text-light: #F5F5F5;
+            --text-muted: #A0A0A0;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: var(--dark-bg);
+            color: var(--text-light);
+            padding: 30px 6%;
+        }
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 40px;
+            border-bottom: 1px solid #222;
+            padding-bottom: 15px;
+        }
+        .header h1 { color: var(--brand-yellow); font-size: 1.5rem; }
+        .btn-back {
+            color: var(--text-light);
+            text-decoration: none;
+            border: 1px solid #333;
+            padding: 8px 16px;
+            border-radius: 6px;
+            font-size: 0.9rem;
+        }
+        .box {
+            max-width: 500px;
+            margin: 40px auto;
+            background: var(--card-bg);
+            padding: 35px;
+            border-radius: 14px;
+            border: 1px solid #252525;
+        }
+        .box h2 { margin-bottom: 20px; color: var(--brand-yellow); }
+        .form-group { margin-bottom: 16px; }
+        label { display: block; margin-bottom: 6px; font-size: 0.9rem; color: var(--text-muted); }
+        input, select, textarea {
+            width: 100%;
+            padding: 12px;
+            background: #0D0D0D;
+            border: 1px solid #333;
+            border-radius: 8px;
+            color: #fff;
+            font-family: inherit;
+        }
+        input:focus, select:focus, textarea:focus { outline: none; border-color: var(--brand-yellow); }
+        .btn-yellow {
+            width: 100%;
+            background: var(--brand-yellow);
+            color: #000;
+            border: none;
+            padding: 13px;
+            border-radius: 8px;
+            font-weight: 700;
+            cursor: pointer;
+            font-size: 1rem;
+            margin-top: 10px;
+        }
+        .dashboard { max-width: 900px; margin: 0 auto; display: none; }
+        .work-list { margin-top: 30px; display: grid; gap: 15px; }
+        .work-item {
+            background: var(--card-bg);
+            padding: 18px;
+            border-radius: 10px;
+            border: 1px solid #252525;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 15px;
+        }
+        .btn-delete {
+            background: #ff3b3b;
+            color: #fff;
+            border: none;
+            padding: 8px 14px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-weight: 600;
+        }
+        .logout-btn {
+            background: #252525;
+            color: #fff;
+            border: none;
+            padding: 8px 16px;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <h1>USTHACO ADMIN</h1>
+        <div>
+            <a href="index.html" class="btn-back">← View Website</a>
+            <button id="logoutBtn" class="logout-btn" style="display:none; margin-left:10px;">Logout</button>
+        </div>
+    </div>
+
+    <!-- Login Section -->
+    <div class="box" id="loginSection">
+        <h2>Admin Login</h2>
+        <div class="form-group">
+            <label>Admin Email</label>
+            <input type="email" id="adminEmail" placeholder="usthaco@gmail.com">
+        </div>
+        <div class="form-group">
+            <label>Password</label>
+            <input type="password" id="adminPass" placeholder="••••••••">
+        </div>
+        <button class="btn-yellow" id="loginBtn">Login</button>
+        <p id="loginError" style="color:#ff4d4d; margin-top:12px; font-size:0.85rem;"></p>
+    </div>
+
+    <!-- Dashboard Section -->
+    <div class="dashboard" id="dashboardSection">
+        <div class="box" style="max-width:100%; margin:0 0 30px 0;">
+            <h2>Add New Portfolio Work</h2>
+            <div class="form-group">
+                <label>Project Title</label>
+                <input type="text" id="workTitle" placeholder="e.g., Wedding Teaser Film">
+            </div>
+            <div class="form-group">
+                <label>Category</label>
+                <select id="workCategory">
+                    <option value="reels">Reels / Shorts</option>
+                    <option value="commercial">Commercial</option>
+                    <option value="events">Event Films</option>
+                    <option value="design">Design / Others</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label>Video / Project Link (YouTube, Instagram, Google Drive, Pinterest)</label>
+                <input type="url" id="workLink" placeholder="https://...">
+            </div>
+            <div class="form-group">
+                <label>Thumbnail Image URL (Optional)</label>
+                <input type="url" id="workThumb" placeholder="https://... (Leave blank for default theme)">
+            </div>
+            <div class="form-group">
+                <label>Short Description</label>
+                <textarea id="workDesc" rows="2" placeholder="Brief note about editing style, color grading, etc."></textarea>
+            </div>
+            <button class="btn-yellow" id="addWorkBtn">+ Publish Work</button>
+        </div>
+
+        <h3 style="color:var(--brand-yellow); margin-bottom:15px;">Published Works</h3>
+        <div class="work-list" id="adminWorkList">
+            <p style="color:var(--text-muted);">Loading works...</p>
+        </div>
+    </div>
+
+    <script type="module" src="admin.js"></script>
+</body>
+</html>

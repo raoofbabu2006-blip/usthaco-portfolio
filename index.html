@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Usthaco Creative | Video Editor & Visual Storyteller</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav>
+        <a href="#" class="logo">
+            <img src="images/image.png" alt="Usthaco Creative Logo" class="logo-img">
+            <span>USTHACO CREATIVE</span>
+        </a>
+        <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#portfolio">Projects</a></li>
+            <li><a href="#tools">Software</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="hero-tag">3+ Years of Visual Storytelling • Wandoor</div>
+        <h1>Crafting Frames That <span>Tell Your Story.</span></h1>
+        <p>Welcome to <strong>Usthaco Creative</strong> — an all-in-one creative studio based in Kattumunda, Wandoor. Transforming raw footage and ideas into cinematic films, viral reels, and high-impact brand visuals.</p>
+        <div class="btn-group">
+            <a href="#portfolio" class="btn-primary">Explore Works</a>
+            <a href="https://wa.me/919562403146" target="_blank" class="btn-outline">WhatsApp Now</a>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section id="about">
+        <div class="about-container">
+            <div class="about-text">
+                <div class="sub-heading">WHO WE ARE</div>
+                <h2>Turning Vision Into <span>Visual Reality</span></h2>
+                <p>With over <strong>3 years of hands-on experience</strong> in video editing, filmmaking, and creative design, <strong>Usthaco Creative</strong> delivers end-to-end visual solutions for brands, creators, and events.</p>
+                <p>From fast-paced social media reels and commercial ads to cinematic wedding highlights and graphic design, every frame is crafted with precision, rhythm, and storytelling.</p>
+                <div class="stats-row">
+                    <div class="stat-box">
+                        <h3>3+</h3>
+                        <span>Years Experience</span>
+                    </div>
+                    <div class="stat-box">
+                        <h3>100%</h3>
+                        <span>Creative Freedom</span>
+                    </div>
+                    <div class="stat-box">
+                        <h3>All-in-1</h3>
+                        <span>Media Solutions</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services">
+        <div class="section-title">
+            <h2>What We <span>Do</span></h2>
+        </div>
+        <div class="services-grid">
+            <div class="service-card">
+                <span class="service-icon">🎬</span>
+                <h3>Commercial & Brand Ads</h3>
+                <p>High-retention promotional videos, product showcases, and brand advertisements tailored for social media and digital platforms.</p>
+            </div>
+            <div class="service-card">
+                <span class="service-icon">📱</span>
+                <h3>Reels & Short-Form Edits</h3>
+                <p>Dynamic cuts, beat-synced transitions, sound design, and engaging captions built to maximize reach on Instagram and YouTube.</p>
+            </div>
+            <div class="service-card">
+                <span class="service-icon">🎥</span>
+                <h3>Videography & Event Films</h3>
+                <p>Cinematic wedding teasers, event highlights, and creative shoots with smooth framing and natural lighting.</p>
+            </div>
+            <div class="service-card">
+                <span class="service-icon">🎨</span>
+                <h3>Color, Sound & Design</h3>
+                <p>Theatrical color grading, crisp audio mixing, motion graphics, and poster/thumbnail design under one roof.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio">
+        <div class="section-title">
+            <h2>Featured <span>Works</span></h2>
+        </div>
+        <div class="filter-buttons">
+            <button class="filter-btn active" onclick="filterWork('all', this)">All</button>
+            <button class="filter-btn" onclick="filterWork('reels', this)">Reels / Shorts</button>
+            <button class="filter-btn" onclick="filterWork('commercial', this)">Commercial</button>
+            <button class="filter-btn" onclick="filterWork('events', this)">Event Films</button>
+            <button class="filter-btn" onclick="filterWork('design', this)">Design / Others</button>
+        </div>
+        
+        <div class="portfolio-grid" id="portfolio-container">
+            <div class="empty-state">
+                <p>Showcase works are being updated via Admin Panel...</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tools Section -->
+    <section id="tools">
+        <div class="section-title">
+            <h2>Creative <span>Toolkit</span></h2>
+        </div>
+        <div class="tools-bar">
+            <div class="tool-pill">Adobe Premiere Pro</div>
+            <div class="tool-pill">After Effects</div>
+            <div class="tool-pill">DaVinci Resolve</div>
+            <div class="tool-pill">Adobe Photoshop</div>
+            <div class="tool-pill">CapCut Pro</div>
+            <div class="tool-pill">Adobe Audition</div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <div class="contact-box">
+            <h2>Let's Create Something Iconic!</h2>
+            <p>Based in Kattumunda, Wandoor — available for freelance projects and collaborations worldwide.</p>
+            <div class="contact-links">
+                <a href="https://wa.me/919562403146" target="_blank" class="btn-dark">WhatsApp: +91 9562403146</a>
+                <a href="mailto:usthaco@gmail.com" class="btn-dark-outline">usthaco@gmail.com</a>
+                <a href="https://www.instagram.com/usthaco_creative?knvt=MWF5enlqYzNpeTdwOQ==" target="_blank" class="btn-dark-outline">Instagram</a>
+                <a href="https://pin.it/3lDGWhIwM" target="_blank" class="btn-dark-outline">Pinterest</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 Usthaco Creative • Kattumunda, Wandoor. All Rights Reserved.</p>
+        <a href="admin.html" class="admin-link">Admin Login</a>
+    </footer>
+
+    <script type="module" src="script.js"></script>
+</body>
+</html>
